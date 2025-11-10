@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 25% 15%;
+
+    /* Healthcare teal - primary brand color */
+    --primary: 195 85% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Soft background for secondary elements */
+    --secondary: 195 20% 96%;
+    --secondary-foreground: 195 85% 25%;
+
+    --muted: 210 15% 95%;
+    --muted-foreground: 210 15% 45%;
+
+    /* Wellness green accent */
+    --accent: 145 65% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Urgent/destructive actions */
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Warning/urgent indicators */
+    --warning: 25 95% 55%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Success states */
+    --success: 145 65% 50%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 210 15% 88%;
+    --input: 210 15% 92%;
+    --ring: 195 85% 45%;
+
+    --radius: 0.5rem;
+
+    /* Sidebar colors */
+    --sidebar-background: 195 90% 15%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 195 85% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 195 90% 20%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 195 70% 25%;
+    --sidebar-ring: 195 85% 45%;
+
+    /* Chat bubble colors */
+    --chat-patient: 210 15% 95%;
+    --chat-doctor: 195 85% 45%;
+    --chat-system: 145 40% 95%;
+
+    /* Status colors */
+    --status-urgent: 0 85% 60%;
+    --status-normal: 195 85% 45%;
+    --status-resolved: 145 65% 50%;
+
+    /* Gradient definitions */
+    --gradient-primary: linear-gradient(135deg, hsl(195 85% 45%), hsl(195 85% 35%));
+    --gradient-accent: linear-gradient(135deg, hsl(145 65% 50%), hsl(145 65% 40%));
+  }
+
+  .dark {
+    --background: 210 30% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 210 25% 12%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 210 25% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 195 85% 55%;
+    --primary-foreground: 210 30% 8%;
+
+    --secondary: 210 25% 18%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 210 25% 18%;
+    --muted-foreground: 210 15% 65%;
+
+    --accent: 145 65% 55%;
+    --accent-foreground: 210 30% 8%;
+
+    --destructive: 0 85% 65%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 25 95% 60%;
+    --warning-foreground: 0 0% 100%;
+
+    --success: 145 65% 55%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 210 25% 20%;
+    --input: 210 25% 20%;
+    --ring: 195 85% 55%;
+
+    --sidebar-background: 210 30% 10%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 195 85% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 25% 18%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 210 25% 20%;
+    --sidebar-ring: 195 85% 55%;
+
+    --chat-patient: 210 25% 18%;
+    --chat-doctor: 195 85% 55%;
+    --chat-system: 145 40% 20%;
+
+    --status-urgent: 0 85% 65%;
+    --status-normal: 195 85% 55%;
+    --status-resolved: 145 65% 55%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(195 85% 55%), hsl(195 85% 45%));
+    --gradient-accent: linear-gradient(135deg, hsl(145 65% 55%), hsl(145 65% 45%));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
